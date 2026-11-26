@@ -66,12 +66,12 @@ gem "bootstrap", "~> 5.3"
 
 gem "dartsass-rails", "~> 0.5.1"
 
-gem "compony", "~> 0.11.10"
+gem "compony", "~> 0.12.0"
 
 gem "anchormodel", "~> 0.4.0"
 
-gem "herb", "~> 0.10"
+gem "herb", "~> 0.11"
 
-gem "ransack", "~> 4.4"
+gem "ransack", "~> 6.1"
 
-gem "phonelib", "~> 0.10.15"
+gem "phonelib", "~> 0.11.0"
